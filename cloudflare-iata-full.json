@@ -209,7 +209,7 @@
   },
   "AVA": {
     "place": "Anshun, China",
-    "place_zh": "中国安顺",
+    "place_zh": "Anshun, China",
     "lat": 26.260556,
     "lng": 105.873333,
     "cca2": "CN",
@@ -970,8 +970,8 @@
   "FOR": {
     "place": "Fortaleza, Brazil",
     "place_zh": "巴西福塔莱萨",
-    "lat": -3.775833,
-    "lng": -38.532222,
+    "lat": -3.776177,
+    "lng": -38.533197,
     "cca2": "BR",
     "region": "South America"
   },
